@@ -1,1 +1,0 @@
-/home/yannis/g1_ws/src/g1pilot/launch/bringup_launcher.launch.py

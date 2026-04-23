@@ -1,1 +1,0 @@
-/home/yannis/g1_ws/src/g1pilot/launch/mola_launcher.launch.py
