@@ -1,0 +1,127 @@
+[0.530s] Invoking command in '/home/yannis/g1_ws/build/g1pilot': PYTHONPATH=/home/yannis/g1_ws/build/g1pilot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/yannis/g1_ws/build/g1pilot/build --no-deps symlink_data
+[0.756s] running develop
+[0.895s] running egg_info
+[0.895s] creating g1pilot.egg-info
+[0.895s] writing g1pilot.egg-info/PKG-INFO
+[0.895s] writing dependency_links to g1pilot.egg-info/dependency_links.txt
+[0.896s] writing entry points to g1pilot.egg-info/entry_points.txt
+[0.896s] writing requirements to g1pilot.egg-info/requires.txt
+[0.896s] writing top-level names to g1pilot.egg-info/top_level.txt
+[0.896s] writing manifest file 'g1pilot.egg-info/SOURCES.txt'
+[0.898s] reading manifest file 'g1pilot.egg-info/SOURCES.txt'
+[0.900s] writing manifest file 'g1pilot.egg-info/SOURCES.txt'
+[0.901s] running build_ext
+[0.901s] Creating /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot.egg-link (link to .)
+[0.902s] Installing arm_controller script to /home/yannis/g1_ws/install/g1pilot/lib/g1pilot
+[0.902s] Installing create_map script to /home/yannis/g1_ws/install/g1pilot/lib/g1pilot
+[0.902s] Installing dijkstra_planner script to /home/yannis/g1_ws/install/g1pilot/lib/g1pilot
+[0.902s] Installing dx3_controller script to /home/yannis/g1_ws/install/g1pilot/lib/g1pilot
+[0.902s] Installing interactive_marker script to /home/yannis/g1_ws/install/g1pilot/lib/g1pilot
+[0.902s] Installing joy_mux script to /home/yannis/g1_ws/install/g1pilot/lib/g1pilot
+[0.902s] Installing joystick script to /home/yannis/g1_ws/install/g1pilot/lib/g1pilot
+[0.903s] Installing loco_client script to /home/yannis/g1_ws/install/g1pilot/lib/g1pilot
+[0.903s] Installing mola_fixed script to /home/yannis/g1_ws/install/g1pilot/lib/g1pilot
+[0.903s] Installing nav2point script to /home/yannis/g1_ws/install/g1pilot/lib/g1pilot
+[0.903s] Installing robot_state script to /home/yannis/g1_ws/install/g1pilot/lib/g1pilot
+[0.903s] Installing ui_interface script to /home/yannis/g1_ws/install/g1pilot/lib/g1pilot
+[0.903s] 
+[0.903s] Installed /home/yannis/g1_ws/build/g1pilot
+[0.903s] running symlink_data
+[0.904s] creating /home/yannis/g1_ws/install/g1pilot/share/ament_index
+[0.904s] creating /home/yannis/g1_ws/install/g1pilot/share/ament_index/resource_index
+[0.904s] creating /home/yannis/g1_ws/install/g1pilot/share/ament_index/resource_index/packages
+[0.904s] symbolically linking /home/yannis/g1_ws/build/g1pilot/resource/g1pilot -> /home/yannis/g1_ws/install/g1pilot/share/ament_index/resource_index/packages
+[0.904s] symbolically linking /home/yannis/g1_ws/build/g1pilot/package.xml -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot
+[0.904s] creating /home/yannis/g1_ws/install/g1pilot/share/g1pilot/launch
+[0.904s] symbolically linking /home/yannis/g1_ws/build/g1pilot/launch/robot_state_launcher.launch.py -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/launch
+[0.904s] symbolically linking /home/yannis/g1_ws/build/g1pilot/launch/teleoperation_launcher.launch.py -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/launch
+[0.904s] symbolically linking /home/yannis/g1_ws/build/g1pilot/launch/navigation_launcher.launch.py -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/launch
+[0.905s] symbolically linking /home/yannis/g1_ws/build/g1pilot/launch/mola_launcher.launch.py -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/launch
+[0.905s] symbolically linking /home/yannis/g1_ws/build/g1pilot/launch/livox_launcher.launch.py -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/launch
+[0.905s] symbolically linking /home/yannis/g1_ws/build/g1pilot/launch/manipulation_launcher.launch.py -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/launch
+[0.905s] symbolically linking /home/yannis/g1_ws/build/g1pilot/launch/bringup_launcher.launch.py -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/launch
+[0.905s] creating /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files
+[0.905s] creating /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/urdf
+[0.905s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/urdf/29dof.urdf -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/urdf
+[0.905s] creating /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/xml
+[0.905s] creating /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.905s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/left_wrist_roll_coll.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.905s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/head_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.905s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/left_wrist_pitch_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.905s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/right_shoulder_pitch_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.905s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/right_shoulder_yaw_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.905s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/left_wrist_roll_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.906s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/left_ankle_roll_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.906s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/right_hip_roll_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.906s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/right_wrist_roll_coll.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.906s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/right_ankle_pitch_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.906s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/torso_constraint_R_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.906s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/torso_link_23dof_rev_1_0_coll.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.906s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/right_wrist_pitch_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.906s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/left_hand_thumb_0_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.906s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/right_hand_middle_1_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.906s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/left_wrist_roll_rubber_hand_coll.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.906s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/right_wrist_yaw_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.906s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/left_ankle_pitch_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.906s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/shoulder_roll_coll_cylinder.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.906s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/left_hip_roll_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.906s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/right_knee_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.906s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/left_hand_middle_1_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.907s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/right_wrist_roll_rubber_hand.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.907s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/right_ankle_roll_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.907s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/left_hip_pitch_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.907s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/shoulder_pitch_coll_cylinder.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.907s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/left_rubber_palm_coll.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.907s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/right_wrist_roll_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.907s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/waist_yaw_link_rev_1_0.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.907s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/right_rubber_hand.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.907s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/right_hand_thumb_2_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.907s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/left_wrist_yaw_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.907s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/head_link_coll.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.907s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/left_hip_yaw_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.907s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/waist_constraint_L.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.907s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/right_shoulder_roll_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.907s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/waist_roll_link_rev_1_0.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.907s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/waist_yaw_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.908s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/waist_roll_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.908s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/right_hand_palm_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.908s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/waist_constraint_R.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.908s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/right_rubber_palm_coll.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.908s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/left_hand_thumb_2_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.908s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/torso_constraint_L_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.908s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/right_hand_thumb_1_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.908s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/torso_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.908s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/pelvis.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.908s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/logo_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.908s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/left_hand_palm_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.908s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/left_shoulder_yaw_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.908s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/right_hip_yaw_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.908s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/torso_constraint_L_rod_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.908s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/left_wrist_roll_rubber_hand.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.908s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/waist_support_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.909s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/torso_link_rev_1_0.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.909s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/left_hand_index_0_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.909s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/left_hand_index_1_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.909s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/left_hand_middle_0_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.909s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/torso_constraint_R_rod_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.909s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/left_shoulder_roll_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.909s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/left_shoulder_yaw_link_coll.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.909s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/left_shoulder_pitch_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.909s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/left_knee_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.909s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/right_hand_index_1_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.909s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/left_hand_thumb_1_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.909s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/right_wrist_roll_rubber_hand_coll.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.909s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/torso_link_23dof_rev_1_0.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.909s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/left_elbow_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.909s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/left_rubber_hand.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.909s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/right_hand_thumb_0_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.909s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/right_elbow_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.909s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/right_hip_pitch_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.910s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/right_hand_middle_0_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.910s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/pelvis_contour_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.910s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/right_shoulder_yaw_link_coll.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.910s] symbolically linking /home/yannis/g1_ws/build/g1pilot/description_files/meshes/right_hand_index_0_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+[0.910s] creating /home/yannis/g1_ws/install/g1pilot/share/g1pilot/config
+[0.910s] symbolically linking /home/yannis/g1_ws/build/g1pilot/config/config.yaml -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/config
+[0.910s] creating /home/yannis/g1_ws/install/g1pilot/share/g1pilot/rviz
+[0.930s] Invoked command in '/home/yannis/g1_ws/build/g1pilot' returned '0': PYTHONPATH=/home/yannis/g1_ws/build/g1pilot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/yannis/g1_ws/build/g1pilot/build --no-deps symlink_data

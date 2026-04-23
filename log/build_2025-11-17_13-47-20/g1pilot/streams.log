@@ -1,0 +1,34 @@
+[0.573s] Invoking command in '/home/yannis/g1_ws/src/g1pilot': PYTHONPATH=/home/yannis/g1_ws/build/g1pilot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/g1pilot build --build-base /home/yannis/g1_ws/build/g1pilot/build install --record /home/yannis/g1_ws/build/g1pilot/install.log --single-version-externally-managed install_data
+[0.798s] running egg_info
+[0.799s] writing ../../build/g1pilot/g1pilot.egg-info/PKG-INFO
+[0.799s] writing dependency_links to ../../build/g1pilot/g1pilot.egg-info/dependency_links.txt
+[0.799s] writing entry points to ../../build/g1pilot/g1pilot.egg-info/entry_points.txt
+[0.799s] writing requirements to ../../build/g1pilot/g1pilot.egg-info/requires.txt
+[0.799s] writing top-level names to ../../build/g1pilot/g1pilot.egg-info/top_level.txt
+[0.802s] reading manifest file '../../build/g1pilot/g1pilot.egg-info/SOURCES.txt'
+[0.802s] adding license file 'LICENSE'
+[0.804s] writing manifest file '../../build/g1pilot/g1pilot.egg-info/SOURCES.txt'
+[0.804s] running build
+[0.804s] running build_py
+[0.807s] running install
+[0.807s] running install_lib
+[0.810s] running install_data
+[0.812s] running install_egg_info
+[0.814s] removing '/home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot-0.0.0-py3.10.egg-info' (and everything under it)
+[0.814s] Copying ../../build/g1pilot/g1pilot.egg-info to /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot-0.0.0-py3.10.egg-info
+[0.815s] running install_scripts
+[0.833s] Installing arm_controller script to /home/yannis/g1_ws/install/g1pilot/lib/g1pilot
+[0.833s] Installing arm_gui script to /home/yannis/g1_ws/install/g1pilot/lib/g1pilot
+[0.833s] Installing create_map script to /home/yannis/g1_ws/install/g1pilot/lib/g1pilot
+[0.833s] Installing dijkstra_planner script to /home/yannis/g1_ws/install/g1pilot/lib/g1pilot
+[0.833s] Installing dx3_controller script to /home/yannis/g1_ws/install/g1pilot/lib/g1pilot
+[0.833s] Installing interactive_marker script to /home/yannis/g1_ws/install/g1pilot/lib/g1pilot
+[0.834s] Installing joy_mux script to /home/yannis/g1_ws/install/g1pilot/lib/g1pilot
+[0.834s] Installing joystick script to /home/yannis/g1_ws/install/g1pilot/lib/g1pilot
+[0.834s] Installing loco_client script to /home/yannis/g1_ws/install/g1pilot/lib/g1pilot
+[0.834s] Installing mola_fixed script to /home/yannis/g1_ws/install/g1pilot/lib/g1pilot
+[0.834s] Installing nav2point script to /home/yannis/g1_ws/install/g1pilot/lib/g1pilot
+[0.834s] Installing robot_state script to /home/yannis/g1_ws/install/g1pilot/lib/g1pilot
+[0.834s] Installing ui_interface script to /home/yannis/g1_ws/install/g1pilot/lib/g1pilot
+[0.835s] writing list of installed files to '/home/yannis/g1_ws/build/g1pilot/install.log'
+[0.861s] Invoked command in '/home/yannis/g1_ws/src/g1pilot' returned '0': PYTHONPATH=/home/yannis/g1_ws/build/g1pilot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/g1pilot build --build-base /home/yannis/g1_ws/build/g1pilot/build install --record /home/yannis/g1_ws/build/g1pilot/install.log --single-version-externally-managed install_data

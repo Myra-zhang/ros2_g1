@@ -1,0 +1,1 @@
+/home/yannis/g1_ws/src/g1pilot/launch/navigation_launcher.launch.py

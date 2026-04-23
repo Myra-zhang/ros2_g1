@@ -1,0 +1,199 @@
+running egg_info
+writing ../../build/g1pilot/g1pilot.egg-info/PKG-INFO
+writing dependency_links to ../../build/g1pilot/g1pilot.egg-info/dependency_links.txt
+writing entry points to ../../build/g1pilot/g1pilot.egg-info/entry_points.txt
+writing requirements to ../../build/g1pilot/g1pilot.egg-info/requires.txt
+writing top-level names to ../../build/g1pilot/g1pilot.egg-info/top_level.txt
+reading manifest file '../../build/g1pilot/g1pilot.egg-info/SOURCES.txt'
+adding license file 'LICENSE'
+writing manifest file '../../build/g1pilot/g1pilot.egg-info/SOURCES.txt'
+running build
+running build_py
+copying g1pilot/__init__.py -> /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot
+copying g1pilot/manipulation/dx3_hand.py -> /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/manipulation
+copying g1pilot/manipulation/arm_controller.py -> /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/manipulation
+copying g1pilot/manipulation/interactive_marker.py -> /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/manipulation
+copying g1pilot/manipulation/__init__.py -> /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/manipulation
+copying g1pilot/teleoperation/ui_interface.py -> /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/teleoperation
+copying g1pilot/teleoperation/joystick.py -> /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/teleoperation
+copying g1pilot/teleoperation/joy_mux.py -> /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/teleoperation
+copying g1pilot/teleoperation/__init__.py -> /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/teleoperation
+copying g1pilot/state/lights.py -> /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/state
+copying g1pilot/state/robot_state.py -> /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/state
+copying g1pilot/state/__init__.py -> /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/state
+copying g1pilot/state/voice.py -> /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/state
+copying g1pilot/navigation/dijkstra_planner.py -> /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/navigation
+copying g1pilot/navigation/create_map.py -> /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/navigation
+copying g1pilot/navigation/fix_mola_odometry.py -> /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/navigation
+copying g1pilot/navigation/nav2point.py -> /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/navigation
+copying g1pilot/navigation/__init__.py -> /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/navigation
+copying g1pilot/navigation/loco_client.py -> /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/navigation
+copying g1pilot/utils/arm_gui.py -> /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/utils
+copying g1pilot/utils/joints_names.py -> /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/utils
+copying g1pilot/utils/ik_solver.py -> /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/utils
+copying g1pilot/utils/helpers.py -> /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/utils
+copying g1pilot/utils/extract_configuration.py -> /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/utils
+copying g1pilot/utils/window_style.py -> /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/utils
+copying g1pilot/utils/__init__.py -> /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/utils
+copying g1pilot/utils/common.py -> /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/utils
+running install
+running install_lib
+copying /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/manipulation/dx3_hand.py -> /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/manipulation
+copying /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/manipulation/arm_controller.py -> /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/manipulation
+copying /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/manipulation/interactive_marker.py -> /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/manipulation
+copying /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/manipulation/__init__.py -> /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/manipulation
+copying /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/teleoperation/ui_interface.py -> /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/teleoperation
+copying /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/teleoperation/joystick.py -> /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/teleoperation
+copying /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/teleoperation/joy_mux.py -> /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/teleoperation
+copying /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/teleoperation/__init__.py -> /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/teleoperation
+copying /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/state/lights.py -> /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/state
+copying /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/state/robot_state.py -> /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/state
+copying /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/state/__init__.py -> /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/state
+copying /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/state/voice.py -> /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/state
+copying /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/navigation/dijkstra_planner.py -> /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/navigation
+copying /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/navigation/create_map.py -> /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/navigation
+copying /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/navigation/fix_mola_odometry.py -> /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/navigation
+copying /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/navigation/nav2point.py -> /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/navigation
+copying /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/navigation/__init__.py -> /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/navigation
+copying /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/navigation/loco_client.py -> /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/navigation
+copying /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/__init__.py -> /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot
+copying /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/utils/arm_gui.py -> /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/utils
+copying /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/utils/joints_names.py -> /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/utils
+copying /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/utils/ik_solver.py -> /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/utils
+copying /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/utils/helpers.py -> /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/utils
+copying /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/utils/extract_configuration.py -> /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/utils
+copying /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/utils/window_style.py -> /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/utils
+copying /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/utils/__init__.py -> /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/utils
+copying /home/yannis/g1_ws/build/g1pilot/build/lib/g1pilot/utils/common.py -> /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/utils
+byte-compiling /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/manipulation/dx3_hand.py to dx3_hand.cpython-310.pyc
+byte-compiling /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/manipulation/arm_controller.py to arm_controller.cpython-310.pyc
+byte-compiling /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/manipulation/interactive_marker.py to interactive_marker.cpython-310.pyc
+byte-compiling /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/manipulation/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/teleoperation/ui_interface.py to ui_interface.cpython-310.pyc
+byte-compiling /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/teleoperation/joystick.py to joystick.cpython-310.pyc
+byte-compiling /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/teleoperation/joy_mux.py to joy_mux.cpython-310.pyc
+byte-compiling /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/teleoperation/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/state/lights.py to lights.cpython-310.pyc
+byte-compiling /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/state/robot_state.py to robot_state.cpython-310.pyc
+byte-compiling /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/state/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/state/voice.py to voice.cpython-310.pyc
+byte-compiling /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/navigation/dijkstra_planner.py to dijkstra_planner.cpython-310.pyc
+byte-compiling /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/navigation/create_map.py to create_map.cpython-310.pyc
+byte-compiling /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/navigation/fix_mola_odometry.py to fix_mola_odometry.cpython-310.pyc
+byte-compiling /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/navigation/nav2point.py to nav2point.cpython-310.pyc
+byte-compiling /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/navigation/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/navigation/loco_client.py to loco_client.cpython-310.pyc
+byte-compiling /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/utils/arm_gui.py to arm_gui.cpython-310.pyc
+byte-compiling /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/utils/joints_names.py to joints_names.cpython-310.pyc
+byte-compiling /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/utils/ik_solver.py to ik_solver.cpython-310.pyc
+byte-compiling /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/utils/helpers.py to helpers.cpython-310.pyc
+byte-compiling /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/utils/extract_configuration.py to extract_configuration.cpython-310.pyc
+byte-compiling /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/utils/window_style.py to window_style.cpython-310.pyc
+byte-compiling /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/utils/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot/utils/common.py to common.cpython-310.pyc
+running install_data
+copying resource/g1pilot -> /home/yannis/g1_ws/install/g1pilot/share/ament_index/resource_index/packages
+copying package.xml -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot
+copying launch/robot_state_launcher.launch.py -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/launch
+copying launch/teleoperation_launcher.launch.py -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/launch
+copying launch/navigation_launcher.launch.py -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/launch
+copying launch/mola_launcher.launch.py -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/launch
+copying launch/livox_launcher.launch.py -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/launch
+copying launch/manipulation_launcher.launch.py -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/launch
+copying launch/bringup_launcher.launch.py -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/launch
+copying description_files/urdf/29dof.urdf -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/urdf
+copying description_files/meshes/left_wrist_roll_coll.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/head_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/left_wrist_pitch_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/right_shoulder_pitch_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/right_shoulder_yaw_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/left_wrist_roll_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/left_ankle_roll_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/right_hip_roll_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/right_wrist_roll_coll.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/right_ankle_pitch_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/torso_constraint_R_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/torso_link_23dof_rev_1_0_coll.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/right_wrist_pitch_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/left_hand_thumb_0_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/right_hand_middle_1_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/left_wrist_roll_rubber_hand_coll.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/right_wrist_yaw_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/left_ankle_pitch_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/shoulder_roll_coll_cylinder.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/left_hip_roll_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/right_knee_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/left_hand_middle_1_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/right_wrist_roll_rubber_hand.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/right_ankle_roll_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/left_hip_pitch_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/shoulder_pitch_coll_cylinder.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/left_rubber_palm_coll.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/right_wrist_roll_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/waist_yaw_link_rev_1_0.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/right_rubber_hand.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/right_hand_thumb_2_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/left_wrist_yaw_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/head_link_coll.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/left_hip_yaw_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/waist_constraint_L.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/right_shoulder_roll_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/waist_roll_link_rev_1_0.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/waist_yaw_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/waist_roll_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/right_hand_palm_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/waist_constraint_R.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/right_rubber_palm_coll.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/left_hand_thumb_2_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/torso_constraint_L_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/right_hand_thumb_1_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/torso_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/pelvis.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/logo_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/left_hand_palm_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/left_shoulder_yaw_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/right_hip_yaw_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/torso_constraint_L_rod_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/left_wrist_roll_rubber_hand.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/waist_support_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/torso_link_rev_1_0.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/left_hand_index_0_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/left_hand_index_1_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/left_hand_middle_0_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/torso_constraint_R_rod_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/left_shoulder_roll_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/left_shoulder_yaw_link_coll.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/left_shoulder_pitch_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/left_knee_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/right_hand_index_1_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/left_hand_thumb_1_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/right_wrist_roll_rubber_hand_coll.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/torso_link_23dof_rev_1_0.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/left_elbow_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/left_rubber_hand.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/right_hand_thumb_0_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/right_elbow_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/right_hip_pitch_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/right_hand_middle_0_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/pelvis_contour_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/right_shoulder_yaw_link_coll.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying description_files/meshes/right_hand_index_0_link.STL -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/description_files/meshes
+copying config/config.yaml -> /home/yannis/g1_ws/install/g1pilot/share/g1pilot/config
+running install_egg_info
+removing '/home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot-0.0.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/g1pilot/g1pilot.egg-info to /home/yannis/g1_ws/install/g1pilot/lib/python3.10/site-packages/g1pilot-0.0.0-py3.10.egg-info
+running install_scripts
+Installing arm_controller script to /home/yannis/g1_ws/install/g1pilot/lib/g1pilot
+Installing create_map script to /home/yannis/g1_ws/install/g1pilot/lib/g1pilot
+Installing dijkstra_planner script to /home/yannis/g1_ws/install/g1pilot/lib/g1pilot
+Installing dx3_controller script to /home/yannis/g1_ws/install/g1pilot/lib/g1pilot
+Installing interactive_marker script to /home/yannis/g1_ws/install/g1pilot/lib/g1pilot
+Installing joy_mux script to /home/yannis/g1_ws/install/g1pilot/lib/g1pilot
+Installing joystick script to /home/yannis/g1_ws/install/g1pilot/lib/g1pilot
+Installing loco_client script to /home/yannis/g1_ws/install/g1pilot/lib/g1pilot
+Installing mola_fixed script to /home/yannis/g1_ws/install/g1pilot/lib/g1pilot
+Installing nav2point script to /home/yannis/g1_ws/install/g1pilot/lib/g1pilot
+Installing robot_state script to /home/yannis/g1_ws/install/g1pilot/lib/g1pilot
+Installing ui_interface script to /home/yannis/g1_ws/install/g1pilot/lib/g1pilot
+writing list of installed files to '/home/yannis/g1_ws/build/g1pilot/install.log'
